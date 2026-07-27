@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Codex Local API for Zotero",
+  "version": "1.0.2",
+  "description": "Adds loopback-only Zotero endpoints for collection automation.",
+  "author": "Codex",
+  "homepage_url": "https://github.com/openai/codex",
+  "applications": {
+    "zotero": {
+      "id": "codex-local-api@openai.com",
+      "update_url": "https://127.0.0.1/codex-local-api/update.json",
+      "strict_min_version": "9.0.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}
